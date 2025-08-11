@@ -1,0 +1,72 @@
+[
+  {
+    "id": 9,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1428627663,
+    "interestingFact": "India is the world's largest democracy and the birthplace of four major world religions: Hinduism, Buddhism, Jainism, and Sikhism."
+  },
+  {
+    "id": 10,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": 339996563,
+    "interestingFact": "The United States is the third most populous country and has the world's largest economy by nominal GDP."
+  },
+  {
+    "id": 11,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 123294513,
+    "interestingFact": "Japan is made up of over 6,800 islands and has the highest life expectancy of any country in the world."
+  },
+  {
+    "id": 12,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 83369838,
+    "interestingFact": "Germany is known for its engineering prowess and is the largest economy in Europe."
+  },
+  {
+    "id": 13,
+    "countryName": "South Africa",
+    "capital": "Pretoria (administrative), Cape Town (legislative), Bloemfontein (judicial)",
+    "population": 60920000,
+    "interestingFact": "South Africa has three capital cities and is known for its diverse cultures and eleven official languages."
+  },
+  {
+    "id": 14,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": 129875529,
+    "interestingFact": "Mexico introduced chocolate, chilies, and corn to the world and is home to many ancient civilizations like the Aztecs and Maya."
+  },
+  {
+    "id": 15,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": 59037460,
+    "interestingFact": "Rome, the capital of Italy, was once the center of the vast Roman Empire, and it is home to the Vatican City."
+  },
+  {
+    "id": 16,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 38929902,
+    "interestingFact": "Canada has the longest coastline in the world and more lakes than the rest of the world combined."
+  },
+  {
+    "id": 17,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": 68307400,
+    "interestingFact": "The UK is made up of four countries: England, Scotland, Wales, and Northern Ireland, and was once the heart of the British Empire."
+  },
+  {
+    "id": 18,
+    "countryName": "Indonesia",
+    "capital": "Jakarta",
+    "population": 277534122,
+    "interestingFact": "Indonesia is the world’s largest archipelago, consisting of over 17,000 islands."
+  }
+]
